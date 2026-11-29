@@ -1,0 +1,10 @@
+{
+  "name": "angular",
+  "framework": "angular",
+  "installCommand": "npm ci --no-audit --no-fund",
+  "buildCommand": "npm run build",
+  "assets": {
+    "directory": "dist/angular/browser",
+    "notFoundStrategy": "404Page"
+  }
+}

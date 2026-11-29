@@ -1,0 +1,28 @@
+{
+  "assertions": [
+    {
+      "path": "/",
+      "expectedStatus": 200,
+      "bodyContains": "<h1>SvelteKit Static Pages</h1>",
+      "headersContain": { "content-type": "text/html" }
+    },
+    {
+      "path": "/guide/setup/",
+      "expectedStatus": 200,
+      "bodyContains": "<h1>SvelteKit Static Setup Guide</h1>",
+      "headersContain": { "content-type": "text/html" }
+    },
+    {
+      "path": "/robots.txt",
+      "expectedStatus": 200,
+      "bodyContains": "User-agent: *",
+      "headersContain": { "content-type": "text/plain" }
+    },
+    {
+      "path": "/esa-fixture-does-not-exist/",
+      "expectedStatus": 404,
+      "bodyContains": "<h1>SvelteKit Static Not Found</h1>",
+      "headersContain": { "content-type": "text/html" }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "sveltekit-static",
+  "framework": "sveltekit",
+  "installCommand": "npm ci --no-audit --no-fund",
+  "buildCommand": "npm run build",
+  "assets": {
+    "directory": "build",
+    "notFoundStrategy": "404Page"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "assertions": [
+    { "path": "/", "expectedStatus": 200, "bodyContains": "Docusaurus static regression" },
+    { "path": "/docs/guide/esa-pages/", "expectedStatus": 200, "bodyContains": "Docusaurus nested document regression" },
+    { "path": "/esa-fixture-does-not-exist", "expectedStatus": 404, "bodyContains": "Page Not Found" }
+  ]
+}

@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  color: #203042;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+nav, main {
+  max-width: 48rem;
+  margin: 1rem auto;
+  padding: 0 1rem;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+}

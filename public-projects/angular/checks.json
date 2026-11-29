@@ -1,0 +1,22 @@
+{
+  "assertions": [
+    {
+      "path": "/",
+      "expectedStatus": 200,
+      "bodyContains": "Angular static site",
+      "headersContain": { "content-type": "text/html" }
+    },
+    {
+      "path": "/guide/getting-started/",
+      "expectedStatus": 200,
+      "bodyContains": "Angular getting started",
+      "headersContain": { "content-type": "text/html" }
+    },
+    {
+      "path": "/esa-fixture-does-not-exist",
+      "expectedStatus": 404,
+      "bodyContains": "Angular static page not found",
+      "headersContain": { "content-type": "text/html" }
+    }
+  ]
+}

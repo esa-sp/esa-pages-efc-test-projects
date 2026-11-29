@@ -1,6 +1,6 @@
-# 公网 Express 与 Vercel 回归项目
+# 公网 Express、Vercel 与框架回归项目
 
-两个优先批次及后续第三方 Express 项目。每个目录可单独作为 ESA Root Directory。各项目的 `README.esa.md` 记录原仓库、固定提交、为测试做的适配、启动方式和通过条件。各目录保留应用源码、依赖锁以及上游提供的许可证文件或声明。
+每个目录可单独作为 ESA Root Directory。项目说明记录上游、固定版本、测试适配、启动方式和通过条件。各目录保留应用源码、依赖锁以及上游提供的许可证文件或声明。
 
 | 项目 | ESA Root Directory | 主验收点 |
 | --- | --- | --- |
@@ -10,6 +10,9 @@
 | Vercel CLI Express | [`public-projects/vercel-cli-express`](./vercel-cli-express/README.esa.md) | TypeScript 默认导出，动态 API 参数正确返回 |
 | Vercel Vite React | [`public-projects/vercel-vite-react`](./vercel-vite-react/README.esa.md) | 静态首页、图片和 HTML 引用的哈希文件 |
 | Next.js 静态导出 | [`public-projects/vercel-next-static`](./vercel-next-static/README.esa.md) | `out/` 首页、静态路由、实际脚本和样式 |
+| Angular 预渲染 | [`public-projects/angular`](./angular/README.esa.md) | `dist/angular/browser`、预渲染深链接、自定义 404 |
+| SvelteKit 静态 | [`public-projects/sveltekit-static`](./sveltekit-static/README.md) | `adapter-static`、预渲染深链接、自定义 404 |
+| Docusaurus | [`public-projects/docusaurus`](./docusaurus/README.md) | 静态文档深链接、自定义 404、实际脚本和样式 |
 | w3cj Express API | [`public-projects/w3cj-express-api-ts`](./w3cj-express-api-ts/README.esa.md) | tsc 编译后的入口、JSON API 和 404 |
 | Vercel 市场 Express | [`public-projects/vercel-gallery-express`](./vercel-gallery-express/README.esa.md) | Express 4、动态健康状态、`sendFile` 和 Assets |
 | Vercel Next.js | [`public-projects/vercel-nextjs`](./vercel-nextjs/README.esa.md) | Next App Router 生产启动、首页及哈希文件 |
