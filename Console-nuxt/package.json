@@ -1,0 +1,28 @@
+{
+  "name": "console-nuxt-efc-test",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "start": "node .output/server/index.mjs",
+    "test": "node --test server.test.mjs",
+    "probe": "node probe.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0 <23"
+  },
+  "dependencies": {
+    "nuxt": "3.14.0"
+  },
+  "overrides": {
+    "nitropack": "2.10.2",
+    "@babel/core": "7.29.7",
+    "@babel/generator": "7.29.7",
+    "@babel/template": "7.29.7",
+    "@babel/traverse": "7.29.7",
+    "@babel/parser": "7.29.7",
+    "@babel/types": "7.29.7",
+    "@babel/code-frame": "7.29.7"
+  }
+}

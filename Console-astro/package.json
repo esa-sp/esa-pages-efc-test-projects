@@ -1,0 +1,23 @@
+{
+  "name": "console-astro-efc-test",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "start": "node dist/server/entry.mjs",
+    "test": "node --test server.test.mjs",
+    "probe": "node probe.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0 <23"
+  },
+  "dependencies": {
+    "astro": "5.18.0",
+    "@astrojs/node": "9.5.5"
+  },
+  "overrides": {
+    "@babel/parser": "7.29.7",
+    "@babel/types": "7.29.7"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "efc-console-next",
+  "installCommand": "npm install --no-audit --no-fund",
+  "buildCommand": "npm run build"
+}
