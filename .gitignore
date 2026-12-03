@@ -43,6 +43,9 @@ Nuxt-app/assets/*
 !public-projects/**/src/assets/
 !public-projects/**/app/assets/
 !public-projects/**/public/assets/
+!public-projects/esa-nuxt-static/assets/
+public-projects/esa-nuxt-static/assets/*
+!public-projects/esa-nuxt-static/assets/css/
 public-projects/**/.next/
 public-projects/**/.astro/
 public-projects/**/.turbo/

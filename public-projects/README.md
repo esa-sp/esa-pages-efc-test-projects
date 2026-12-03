@@ -17,9 +17,11 @@
 | Vercel 市场 Express | [`public-projects/vercel-gallery-express`](./vercel-gallery-express/README.esa.md) | Express 4、动态健康状态、`sendFile` 和 Assets |
 | Vercel Next.js | [`public-projects/vercel-nextjs`](./vercel-nextjs/README.esa.md) | Next App Router 生产启动、首页及哈希文件 |
 | Vercel Nuxt 4 | [`public-projects/vercel-nuxt4`](./vercel-nuxt4/README.esa.md) | Nitro 生产启动、SSR API 和静态资源 |
+| ESA Nuxt 静态模板 | [`public-projects/esa-nuxt-static`](./esa-nuxt-static/README.esa.md) | `npm run build` 调用 `nuxt generate`，静态页面和资源 |
 | Vercel Astro | [`public-projects/vercel-astro`](./vercel-astro/README.esa.md) | Astro 静态首页、SSR、SWR 响应头和图片 |
 | Vite React + Express SSR | [`public-projects/vite-react-express-ssr`](./vite-react-express-ssr/README.esa.md) | 同一 Express 服务交付动态 HTML 和客户端产物 |
 | Google Cloud Express | [`public-projects/google-cloud-express`](./google-cloud-express/README.esa.md) | Node ESM 和监听端口，固定问候及 404 |
+| Bun 安装 Express | [`public-projects/bun-express`](./bun-express/README.esa.md) | Bun 按锁文件安装依赖，FC 在 Node.js 上启动 |
 | Azure Express | [`public-projects/azure-express`](./azure-express/README.esa.md) | Express 4 CommonJS、内存 API 与 JSON 404 |
 | Docker Todo 后端 | [`public-projects/docker-todo-backend`](./docker-todo-backend/README.esa.md) | Express 5 与原生 SQLite，列表读取 |
 | RealWorld Express | [`public-projects/realworld-express`](./realworld-express/README.esa.md) | Prisma 和 PostgreSQL、实际数据库读取 |

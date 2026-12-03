@@ -1,0 +1,5 @@
+{
+  "name": "bun-express",
+  "installCommand": "bun install --frozen-lockfile",
+  "regionFunction": { "runtime": "nodejs22" }
+}

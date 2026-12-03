@@ -1,0 +1,8 @@
+{
+  "assertions": [
+    { "path": "/", "expectedStatus": 200, "bodyContains": "Creative Flow" },
+    { "path": "/features/", "expectedStatus": 200, "bodyContains": "Creative Expression" },
+    { "path": "/about/", "expectedStatus": 200, "bodyContains": "An Art Form" },
+    { "path": "/__esa_missing__", "expectedStatus": 404 }
+  ]
+}

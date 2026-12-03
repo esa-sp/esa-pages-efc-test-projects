@@ -1,0 +1,4 @@
+{
+  "install": ["bun", "install", "--frozen-lockfile"],
+  "start": ["node", "index.js"]
+}
