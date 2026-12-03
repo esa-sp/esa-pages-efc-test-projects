@@ -4,6 +4,7 @@
 **/npm-shrinkwrap.json
 **/pnpm-lock.yaml
 **/yarn.lock
+!Nuxt4-hybrid/package-lock.json
 
 # TestStep / framework build artifacts
 **/index.zip
