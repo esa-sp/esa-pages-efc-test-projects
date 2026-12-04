@@ -6,7 +6,7 @@
 #   ./probe.sh http://127.0.0.1:3101     # 本地（见 README「本地验证」）
 #   SLOW=1 ./probe.sh <base>             # 额外跑 swr 过期（约 40s）
 #
-# 判定：✓ 与 README 观测表的「现状」一致；✗ 不一致（需要人工看）；· 只打印观测值。
+# 判定：✓ 与 README 观测表的预期一致；✗ 不一致（需要人工看）；· 只打印观测值。
 # 每次运行带唯一 query（?p=<run>），保证 L1/L2 都是冷的；需要排除 L1 的判定走 /lab/l2/**。
 set -u
 BASE=${1:?用法: ./probe.sh <base-url>}
@@ -154,12 +154,17 @@ check "cache-block 响应头" "max-age=20" "$(hdr cache-control)"
 U="$BASE/lab/isr?p=$RUN"
 page "$U"
 R1=$RID
-check "isr 无 cache-control" "" "$(hdr cache-control)"
-page "$U"
-if [ "$RID" != "$R1" ]; then
-  check "isr 不缓存（每次新 renderId）" changed changed
+ISR_CACHE_CONTROL=$(hdr cache-control)
+if [ "$STATUS" = 200 ] && printf '%s\n' "$ISR_CACHE_CONTROL" | grep -Eiq '(^|,)[[:space:]]*s-maxage=60[[:space:]]*(,|$)'; then
+  check "isr 共享缓存 60 秒" s-maxage=60 s-maxage=60
 else
-  check "isr 不缓存（每次新 renderId）" changed unchanged
+  check "isr 共享缓存 60 秒" s-maxage=60 "HTTP $STATUS, cache-control=[$ISR_CACHE_CONTROL]"
+fi
+page "$U"
+if [ "$STATUS" = 200 ] && [ -n "$R1" ]; then
+  check "isr 重复请求复用 renderId" "$R1" "$RID"
+else
+  check "isr 重复请求复用 renderId" "HTTP 200 且 renderId 一致" "HTTP $STATUS, renderId=[$RID]"
 fi
 
 section "query 拆分缓存"

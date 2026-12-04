@@ -22,7 +22,7 @@ export default defineNuxtConfig({
     '/lab/swr-true': { swr: true },
     // cache 默认 swr=true，要阻塞式重新生成必须显式 swr: false
     '/lab/cache-block': { cache: { maxAge: 20, swr: false } },
-    // isr 只被 vercel/netlify/zeabur preset 识别，这里观察 ESA 上的实际表现
+    // ESA Nitro preset 将 isr: 60 转为 60 秒的 SWR 缓存
     '/lab/isr': { isr: 60 },
     '/lab/personal': { swr: 60 },
     '/lab/personal-varies': { cache: { swr: true, maxAge: 60, varies: ['cookie'] } },
