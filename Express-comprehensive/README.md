@@ -1,5 +1,7 @@
 # Express-comprehensive fixture
 
+> 显式入口验收分支。配置 `regionFunction.entry` 指定 `server.js`，`GET /` 应返回 200 和 `decoy server.js`。以下保留 master 分支的默认入口对照说明。
+
 合并三个 Express 边缘测试场景到一个 fixture：
 
 1. **入口消歧**：`server.js` 是诱饵（不 import Express），`app.js` 是真正的入口
